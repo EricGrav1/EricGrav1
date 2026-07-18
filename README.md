@@ -1,4 +1,4 @@
-# Hey, I'm Eric 👋
+# Welcome!
 
 **Sales leader who builds the tools I wish existed for coaching and developing salespeople.**
 
