@@ -1,3 +1,5 @@
+<img src="https://github.com/EricGrav1.png" width="130" align="right" alt="Eric Gravely" />
+
 # Eric Gravely
 
 **Sales leader who builds the tools I wish existed for coaching and developing salespeople.**
