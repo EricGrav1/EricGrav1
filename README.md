@@ -31,6 +31,18 @@ I lead sales teams for a living. Somewhere along the way I realized the biggest 
 
 ---
 
+## 🔨 Building now
+
+- 🧠 **SalesCoachAI** *(private, in progress)* — an AI coaching companion for sales reps and their managers
+- 🖼️ **thumbnail-forge** — next up: AI background generation and a reusable style-template library
+- 🏆 **sales-job-board** — Phase 1 (rep side) shipped; employer side is next
+
+## 📜 Legacy
+
+- 📋 **[TaskHubb_](https://github.com/EricGrav1/TaskHubb_)** *(archived)* — the project management tool that kept my business organized, and the project that got me building in the first place
+
+---
+
 ## 💡 Why I build
 
 Sales development has a practice problem. Athletes drill every day; salespeople get maybe one role-play a quarter. Trainers know what good looks like but can't scale themselves. And the reps who really *are* great have no way to prove it.
@@ -40,6 +52,10 @@ Every project here attacks a piece of that: making practice fun and unlimited, m
 I build with AI-assisted tooling (mostly Claude Code) — which I think is exactly the point: domain experts can now build the software their industry is missing.
 
 ---
+
+## 📈 GitHub Activity
+
+![Eric's GitHub stats](https://github-readme-stats.vercel.app/api?username=EricGrav1&show_icons=true&theme=github_dark_dimmed&hide_rank=true)
 
 ## 🤝 Connect
 
