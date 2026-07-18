@@ -1,4 +1,4 @@
-# Welcome!
+# Eric Gravely
 
 **Sales leader who builds the tools I wish existed for coaching and developing salespeople.**
 
