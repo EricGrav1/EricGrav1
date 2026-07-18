@@ -61,6 +61,7 @@ I build with AI-assisted tooling (mostly Claude Code) — which I think is exact
 
 ## 🤝 Connect
 
+- 🌐 **[ericgravely.com](https://ericgravely.com)** — my website
 - 💼 GitHub — you're here!
 <!-- Add your LinkedIn: - 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) -->
 
